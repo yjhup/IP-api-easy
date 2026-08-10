@@ -1,0 +1,8 @@
+name = "ip-api-easy"
+main = "index.js"
+compatibility_date = "2026-08-08"
+
+# 开启 worker 日志（可选，高频使用建议关掉）
+# logpush = false
+
+# 无KV、R2、D1绑定，这里不需要额外配置
